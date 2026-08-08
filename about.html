@@ -13,6 +13,9 @@
 <meta property="og:description" content="Learn about 123calendar.online — free, privacy-first printable calendars, planners and US holiday guides that work in any browser.">
 <meta property="og:url" content="https://123calendar.online/about">
 <meta property="og:image" content="https://123calendar.online/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="123Calendar — free printable calendars and planners">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Us | 123Calendar — Free Printable Calendars">
@@ -29,7 +32,7 @@
 </head>
 <body>
 <header class="site-header">
-  <div class="container nav">
+  <nav class="container nav" aria-label="Main">
     <a href="/" class="brand" aria-label="123Calendar home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="2" y="5" width="28" height="25" rx="5" fill="#0d9488"/><rect x="2" y="5" width="28" height="8" rx="5" fill="#0f766e"/><rect x="8" y="2" width="3.5" height="7" rx="1.75" fill="#134e4a"/><rect x="20.5" y="2" width="3.5" height="7" rx="1.75" fill="#134e4a"/><rect x="7" y="17" width="5" height="4" rx="1" fill="#fff"/><rect x="14" y="17" width="5" height="4" rx="1" fill="#99f6e4"/><rect x="21" y="17" width="4" height="4" rx="1" fill="#99f6e4"/><rect x="7" y="23" width="5" height="4" rx="1" fill="#99f6e4"/><rect x="14" y="23" width="5" height="4" rx="1" fill="#fff"/></svg><span>123<span style="color:var(--primary)">Calendar</span></span></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links">
@@ -44,7 +47,7 @@
         </ul></li>
       <li><a href="/blog">Blog</a></li>
     </ul>
-  </div>
+  </nav>
 </header>
 
 <main class="page">
@@ -69,6 +72,33 @@ calendar, and we have no interest in doing so.</p>
 <h2>Free, and staying that way</h2>
 <p>There are no premium tiers, download limits or watermarks. The site is supported by advertising, which covers
 the cost of keeping it online and lets everything stay free for everyone who needs it.</p>
+<h2>How the calendars are built</h2>
+<p>Nothing on this site is a static picture of a month. Every calendar is generated from the actual date rules, so
+the grid, the weekday each date falls on, the week numbers and the working-day counts are calculated rather than
+copied. Moving holidays — Martin Luther King Jr. Day on the third Monday of January, Memorial Day on the last
+Monday of May, Thanksgiving on the fourth Thursday of November, and Easter, which follows the lunar cycle — are
+computed from the same official rules the federal government uses.</p>
+<p>That matters because the most common error on printable-calendar sites is a holiday left on last year's date.
+Calculating instead of copying removes an entire category of mistake.</p>
+
+<h2>Why printed calendars still work</h2>
+<p>Digital calendars are excellent at reminding you about the next thing and poor at showing you the shape of a
+month. A sheet of paper on a fridge or a desk stays permanently visible, works for everybody in a household at
+once, needs no shared account, and cannot be silenced by a notification setting. That is why classrooms, family
+kitchens and shift-based workplaces still run on paper long after everyone started carrying a phone.</p>
+<p>Our aim is simply to make that sheet of paper take fifteen seconds to produce, with your own plans already
+written on it.</p>
+
+<h2>What we do not do</h2>
+<p>We do not ask for an email address, we do not create accounts, we do not upload your data anywhere, and we do
+not put a watermark or a "premium" tier on anything. There is no upsell at the end of the process because there is
+nothing to sell.</p>
+
+<h2>Corrections and accuracy</h2>
+<p>Holiday observance varies by state, employer and school district, and dates for anything other than the eleven
+federal holidays can differ locally. We calculate carefully and review the output, but if you spot something that
+looks wrong we want to hear about it immediately — tell us the page and the date and it will be fixed.</p>
+
 <h2>Get in touch</h2>
 <p>Found a bug, spotted a wrong date, or want a template we do not have yet? Our <a href="/contact">contact
 page</a> is the fastest way to reach us — most of what we build started as a visitor suggestion.</p>
@@ -81,8 +111,8 @@ page</a> is the fastest way to reach us — most of what we build started as a v
         <p>Free printable calendars, planners and US holiday guides. Customize, print or download any month as a
         PDF or image — no signup and no watermark, ever.</p>
       </div>
-      <div>
-        <h4>Calendars</h4>
+      <nav aria-label="Calendars">
+        <p class="foot-title">Calendars</p>
         <ul>
           <li><a href="/">Printable Calendar</a></li>
           <li><a href="/2026-calendar">2026 Calendar</a></li>
@@ -90,25 +120,25 @@ page</a> is the fastest way to reach us — most of what we build started as a v
           <li><a href="/2026-holidays">2026 Holidays</a></li>
           <li><a href="/2027-holidays">2027 Holidays</a></li>
         </ul>
-      </div>
-      <div>
-        <h4>Templates</h4>
+      </nav>
+      <nav aria-label="Templates">
+        <p class="foot-title">Templates</p>
         <ul>
           <li><a href="/blank-calendar">Blank Calendar</a></li>
           <li><a href="/monthly-planner">Monthly Planner</a></li>
           <li><a href="/weekly-planner">Weekly Planner</a></li>
           <li><a href="/blog">Planning Guides</a></li>
         </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
+      </nav>
+      <nav aria-label="Company">
+        <p class="foot-title">Company</p>
         <ul>
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/privacy-policy">Privacy Policy</a></li>
           <li><a href="/terms">Terms of Use</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
     <div class="copyright">© 2026 123calendar.online — Free Printable Calendars. All rights reserved.</div>
   </div>
